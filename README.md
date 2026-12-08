@@ -35,6 +35,7 @@ I make the web work for **everyone**.
 
 ### Accessibility
 
+<p>
 <img src="https://img.shields.io/badge/WCAG_2.2-005A9C?style=flat-square" alt="WCAG 2.2">
 <img src="https://img.shields.io/badge/WAI--ARIA-005A9C?style=flat-square" alt="WAI-ARIA">
 <img src="https://img.shields.io/badge/EN_301_549-003399?style=flat-square" alt="EN 301 549">
@@ -42,9 +43,11 @@ I make the web work for **everyone**.
 <img src="https://img.shields.io/badge/axe--core-4B0082?style=flat-square" alt="axe-core">
 <img src="https://img.shields.io/badge/WAVE-4B0082?style=flat-square" alt="WAVE">
 <img src="https://img.shields.io/badge/VoiceOver-000000?style=flat-square&logo=apple&logoColor=white" alt="VoiceOver">
+</p>
 
 ### Front-end
 
+<p>
 <img src="https://img.shields.io/badge/HTML5-D4431B?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
 <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
 <img src="https://img.shields.io/badge/Sass-C24986?style=flat-square&logo=sass&logoColor=white" alt="Sass">
@@ -54,9 +57,11 @@ I make the web work for **everyone**.
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
 <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native">
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular">
+</p>
 
 ### Testing & tooling
 
+<p>
 <img src="https://img.shields.io/badge/Playwright-248728?style=flat-square" alt="Playwright">
 <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white" alt="Cypress">
 <img src="https://img.shields.io/badge/Stylelint-263238?style=flat-square&logo=stylelint&logoColor=white" alt="Stylelint">
@@ -64,13 +69,16 @@ I make the web work for **everyone**.
 <img src="https://img.shields.io/badge/pnpm-B16107?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm">
 <img src="https://img.shields.io/badge/Git-E13110?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+</p>
 
 ### Design & AI
 
+<p>
 <img src="https://img.shields.io/badge/Figma-DB3B0D?style=flat-square&logo=figma&logoColor=white" alt="Figma">
 <img src="https://img.shields.io/badge/Design_Systems-555555?style=flat-square" alt="Design systems">
 <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
 <img src="https://img.shields.io/badge/Claude-C4522C?style=flat-square&logo=claude&logoColor=white" alt="Claude">
+</p>
 
 ## Certifications
 
