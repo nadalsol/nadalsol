@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Nadal <span aria-hidden="true">👋</span>
+# Hi, I'm Nadal
 
 ## Digital Accessibility Consultant & Front-end Developer
 
@@ -17,21 +17,21 @@ I make the web work for **everyone**.
 
 </div>
 
-## <span aria-hidden="true">🦮</span> What I'm up to
+## What I'm up to
 
-- <span aria-hidden="true">🔍</span> **Auditing websites** against WCAG 2.1/2.2 and EN 301 549, then turning the findings into fixes teams actually want to ship.
-- <span aria-hidden="true">🛠️</span> **Code fixing** thanks to my front-end background, I can roll up my sleeves and apply the code remediations, not just report them.
-- <span aria-hidden="true">⌨️</span> **Unplugging my mouse** and testing with screen readers and the keyboard, because automated tools only catch part of the story.
-- <span aria-hidden="true">🤖</span> **Building scanners** with axe-core and Playwright to catch the rest at scale.
-- <span aria-hidden="true">🧩</span> **Crafting accessible components** in React and TypeScript, shared across design systems.
-- <span aria-hidden="true">🎤</span> **Giving tech talks** on accessibility, CSS, refactoring and design tokens.
-- <span aria-hidden="true">✨</span> **Putting AI to work**: Claude for coding, tooling and audit reports.
+- **Auditing websites** against WCAG 2.1/2.2, turning the findings into fixes teams actually want to ship.
+- **Code fixing**: thanks to my front-end background I can apply the code remediations, not just report them.
+- **Testing with screen readers and the keyboard**, because automated tools only catch part of the issues.
+- **Building automated tools like scanners**, with axe-core and Playwright, to catch the rest at scale.
+- **Crafting accessible components** in React and TypeScript, shared across design systems.
+- **Giving tech talks** on accessibility, CSS, refactoring and design tokens.
+- **Putting AI to work**: Claude for coding, tooling and audit reports.
 
-## <span aria-hidden="true">🌱</span> I’m currently learning
+## I’m currently learning
 
-- <span aria-hidden="true">📚</span> **Studying** for the IAAP (International Association of Accessibility Professionals) WAS (Web Accessibility Specialist) certification.
+- **Studying** for the IAAP (International Association of Accessibility Professionals) WAS (Web Accessibility Specialist) certification.
 
-## <span aria-hidden="true">🛠️</span> Toolbox
+## Toolbox
 
 ### Accessibility
 
@@ -72,32 +72,29 @@ I make the web work for **everyone**.
 <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
 <img src="https://img.shields.io/badge/Claude-C4522C?style=flat-square&logo=claude&logoColor=white" alt="Claude">
 
-## <span aria-hidden="true">🏅</span> Certifications
+## Certifications
 
-| | Certification | Issuer | When |
-|---|---|---|---|
-| ✅ | [CPACC: Certified Professional in Accessibility Core Competencies](https://www.credly.com/badges/9c6daac9-4882-458a-98a9-620637035d37) | IAAP | Nov 2025 |
-| ✅ | [CCAR-F: Claude Certified Architect – Foundations](https://www.credly.com/badges/75b40b54-626a-4511-9aed-5e93f300c562) | Anthropic Academy | Jul 2026 |
-| <span aria-hidden="true">⏳</span> | WAS: Web Accessibility Specialist | IAAP | In progress… |
+| Certification | Issuer | When |
+|---|---|---|
+| [CPACC: Certified Professional in Accessibility Core Competencies](https://www.credly.com/badges/9c6daac9-4882-458a-98a9-620637035d37) | IAAP | Nov 2025 |
+| [CCAR-F: Claude Certified Architect – Foundations](https://www.credly.com/badges/75b40b54-626a-4511-9aed-5e93f300c562) | Anthropic Academy | Jul 2026 |
+| WAS: Web Accessibility Specialist | IAAP | In progress… |
 
-## <span aria-hidden="true">💬</span> Ask me about
+## Ask me about
 
 Accessibility (screen readers, focus management, colour contrast, ARIA and why you often don't need it…), design tokens, front-end architecture, CWV (Core Web Vitals).
 
 I'm happy to chat in **Catalan, Spanish or English**.
 
-## <span aria-hidden="true">📫</span> How to reach me
+## How to reach me
 
 Questions, ideas or an accessibility challenge? I'd love to hear from you:
 
-- <span aria-hidden="true">✉️</span> Email: [nadalsoler@gmail.com](mailto:nadalsoler@gmail.com)
-- <span aria-hidden="true">💼</span> LinkedIn: [linkedin.com/in/nadalsoler](https://www.linkedin.com/in/nadalsoler/?locale=en-US)
-- <span aria-hidden="true">🐦</span> X (formerly Twitter): [@nadalsol](https://x.com/nadalsol)
-
-<div align="center">
+- Email: [nadalsoler@gmail.com](mailto:nadalsoler@gmail.com)
+- LinkedIn: [linkedin.com/in/nadalsoler](https://www.linkedin.com/in/nadalsoler/?locale=en-US)
+- X (formerly Twitter): [@nadalsol](https://x.com/nadalsol)
 
 ---
 
-<sub>This profile tries to practice what it preaches: every badge has alt text and meets WCAG AA colour contrast. Spot an accessibility issue? Please let me know.</sub>
-
-</div>
+> [!NOTE]
+> This profile tries to practise what it preaches: alt text on every badge, WCAG AA colour contrast and no emojis. Spot an accessibility issue? Please let me know.
